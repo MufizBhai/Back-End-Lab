@@ -1,0 +1,30 @@
+<!-- Demonstrate array and object destructuring by extracting values from an array
+and properties from an object. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 2 - P4</title>
+</head>
+<body>
+    <script>
+
+        let colors = ["monday", "tuesday", "wednesday"];
+        let [firstday, secondday, thirdday] = colors;
+        console.log(firstday, secondday, thirdday);
+
+
+        let person = {
+            name: "Mufiz",
+            age: 22,
+            city: "Wankaner"
+        };
+
+        let {name, age, city} = person;
+        console.log(name, age, city);
+        document.write("name: " + name + "<br> age: " + age + "<br> city: " + city);
+    </script>
+</body>
+</html>

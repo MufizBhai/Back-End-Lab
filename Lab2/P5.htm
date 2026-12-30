@@ -1,0 +1,26 @@
+<!-- Demonstrate the spread operator by copying one array into another array and
+combining two arrays. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 2 - P5</title>
+</head>
+<body>
+    <script>
+
+        let originalArray = [1, 2, 3];
+        let copiedArray = [...originalArray];
+        document.write("Original Array: " + originalArray + "<br>");
+        document.write("Copied Array: " + copiedArray + "<br>");
+
+
+        let array1 = [1, 2, 3];
+        let array2 = [4, 5, 6];
+        let combinedArray = [...array1, ...array2];
+        document.write("Combined Array: " + combinedArray + "<br>");
+    </script>
+</body>
+</html>
